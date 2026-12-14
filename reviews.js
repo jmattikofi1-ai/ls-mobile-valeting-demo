@@ -33,7 +33,7 @@ if (reviewGrid) {
     }
 
     const card = document.createElement("article");
-    card.className = "review-card reveal";
+    card.className = "review-card";
     const top = document.createElement("div");
     top.className = "review-top";
     const stars = document.createElement("span");
@@ -70,5 +70,14 @@ if (reviewGrid) {
     person.append(avatar, name);
     card.append(top, label, quote, person);
     reviewGrid.append(card);
+  });
+
+  // A second, non-interactive set makes the visual loop seamless without repeating it to assistive technology.
+  [...reviewGrid.children].forEach((card) => {
+    const copy = card.cloneNode(true);
+    copy.dataset.reviewCopy = "";
+    copy.setAttribute("aria-hidden", "true");
+    copy.inert = true;
+    reviewGrid.append(copy);
   });
 }
