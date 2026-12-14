@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mobile car valeting and detailing in St Albans and surrounding areas. Explore services and prices, then call 07985 611793 for a quote.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#111719">
+  <title>LS Mobile Valeting | A better finish, at your doorstep</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./assets/vendor/gsap.min.js" defer></script>
+  <script src="./assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="./reviews.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="demo-credit">Concept demo by Joseph &middot; EYR.</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="LS Mobile Valeting home">
+        <img src="./assets/logo.jpg" width="500" height="224" alt="LS Mobile Valeting &amp; Professional Detailing Service">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">+</span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#services">Services &amp; prices</a>
+        <a href="#about">Why us</a>
+        <a href="#gallery">Our work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="nav-quote">Get a quote <span aria-hidden="true">&nearr;</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Mobile valeting &amp; detailing &middot; St Albans</p>
+        <h1 id="hero-title">A better finish.<br><span>At your<br>doorstep.</span></h1>
+        <p class="hero-intro">That freshly valeted feeling, without the journey. Professional car care, brought to your home or workplace.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="tel:+447985611793"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg> Call 07985 611793</a>
+          <a class="button button-outline" href="#contact">Get a quote <span aria-hidden="true">&nearr;</span></a>
+        </div>
+        <p class="hero-small">Cars, 4&times;4s, vans &amp; campervans. All given the same care.</p>
+      </div>
+      <figure class="hero-visual">
+        <img src="./assets/hero.jpg" width="1400" height="1050" fetchpriority="high" alt="Glossy black bodywork and headlight after LS Mobile Valeting paint correction">
+        <div class="photo-topline"><span>CARE IN EVERY DETAIL</span><span aria-hidden="true">&nearr;</span></div>
+        <figcaption><span class="photo-caption-label">Not just clean.</span><strong>A finish to be proud of.</strong><span>Valeting &amp; professional detailing</span></figcaption>
+        <div class="photo-index" aria-hidden="true">01 / THE FINISH</div>
+      </figure>
+    </section>
+
+    <div class="proof-strip">
+      <div class="container proof-grid">
+        <p><strong>Since 2008</strong><span>Independent, local car care</span></p>
+        <p><strong>Fully insured</strong><span>Motor trade &amp; public liability</span></p>
+        <p><strong>We come to you</strong><span>Our water. Your electric socket.</span></p>
+      </div>
+    </div>
+
+    <section class="section container" id="services" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">01 / Services &amp; prices</p><h2 id="services-title">Every car.<br><span>Every little detail.</span></h2></div>
+        <p>From a regular refresh to a full transformation. Choose your vehicle to see the published prices, or get in touch for advice.</p>
+      </div>
+      <div class="vehicle-bar">
+        <label for="vehicle">Your vehicle</label>
+        <select id="vehicle">
+          <option value="0">Car</option>
+          <option value="1">Small SUV / 4&times;4</option>
+          <option value="2">Large 4&times;4 / 7-seater</option>
+          <option value="3">Small van</option>
+          <option value="4">Medium van</option>
+          <option value="5">Large van</option>
+          <option value="6">Extra-large van</option>
+          <option value="7">Minibus / campervan</option>
+        </select>
+        <p id="price-context" role="status">Showing prices for a car.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span class="card-number">01 / EXTERIOR</span>
+          <h3>Wash &amp; HD Polish</h3>
+          <p>A clean, polished exterior with a little extra attention to the finish.</p>
+          <p class="price" data-prices="35,40,40,35,40,45,55,55">&pound;35</p>
+          <ul class="tick-list"><li>Hand wash &amp; wax</li><li>High-definition hand polish</li><li>Glass &amp; mirrors cleaned</li><li>Tyres dressed</li></ul>
+          <a class="text-link" href="#contact" data-service="Wash &amp; HD Polish">Ask for a quote <span aria-hidden="true">&nearr;</span></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="card-number">02 / THE REFRESH</span>
+          <h3>Mini Valet</h3>
+          <p>A fresh feel inside and a smart finish outside. The everyday reset.</p>
+          <p class="price" data-prices="35,40,45,35,40,45,50,60+">&pound;35</p>
+          <ul class="tick-list"><li>Hand wash, wax &amp; liquid polish</li><li>Thorough interior vacuum</li><li>Interior surfaces cleaned &amp; dressed</li><li>Glass, bumpers &amp; tyres finished</li></ul>
+          <a class="text-link" href="#contact" data-service="Mini Valet">Ask for a quote <span aria-hidden="true">&nearr;</span></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="card-number">03 / INSIDE MATTERS</span>
+          <h3>Interior Valet</h3>
+          <p>A deeper clean for the space you spend your time in.</p>
+          <p class="price" data-prices="60,70,80,60,65,65,65,75+">&pound;60</p>
+          <ul class="tick-list"><li>Thorough interior vacuum</li><li>Headlining, seats &amp; carpets shampooed</li><li>Glass &amp; interior surfaces cleaned</li><li>Surfaces dressed &amp; fabric fragranced</li></ul>
+          <a class="text-link" href="#contact" data-service="Interior Valet">Ask for a quote <span aria-hidden="true">&nearr;</span></a>
+        </article>
+        <article class="service-card service-card-featured reveal">
+          <span class="card-number">04 / INSIDE &amp; OUT</span>
+          <h3>Full Valet</h3>
+          <p>The complete refresh. Detailed care for your interior and exterior.</p>
+          <p class="price" data-prices="85,95,110+,85,95,100,105,115+">&pound;85</p>
+          <ul class="tick-list"><li>Hand wash, de-tar &amp; liquid polish</li><li>Headlining, seats &amp; carpets shampooed</li><li>Deep vacuum &amp; interior dressing</li><li>Glass, trims &amp; tyres finished</li></ul>
+          <a class="text-link" href="#contact" data-service="Full Valet">Ask for a quote <span aria-hidden="true">&nearr;</span></a>
+        </article>
+      </div>
+      <p class="small-note">Van interior and full valets include cleaning the rear hold. Prices marked + are starting prices. Vehicle condition, extras and area minimums can affect the final quote. All work and additional costs are agreed first.</p>
+      <noscript><p class="notice">The cards show car prices. The complete price lists below work without JavaScript.</p></noscript>
+
+      <div class="price-details">
+        <details>
+          <summary>Compare all vehicle prices <span class="summary-meta">Cars, vans &amp; campervans</span></summary>
+          <div class="details-content">
+            <div class="table-scroll" role="region" aria-label="All vehicle service prices, scroll horizontally if needed" tabindex="0">
+              <table>
+                <caption>Published valet prices</caption>
+                <thead><tr><th scope="col">Vehicle</th><th scope="col">Wash &amp; HD Polish</th><th scope="col">Mini Valet</th><th scope="col">Interior Valet</th><th scope="col">Full Valet</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Car</th><td>&pound;35</td><td>&pound;35</td><td>&pound;60</td><td>&pound;85</td></tr>
+                  <tr><th scope="row">Small SUV / 4&times;4</th><td>&pound;40</td><td>&pound;40</td><td>&pound;70</td><td>&pound;95</td></tr>
+                  <tr><th scope="row">Large 4&times;4 / 7-seater</th><td>&pound;40</td><td>&pound;45</td><td>&pound;80</td><td>&pound;110+</td></tr>
+                  <tr><th scope="row">Small van</th><td>&pound;35</td><td>&pound;35</td><td>&pound;60</td><td>&pound;85</td></tr>
+                  <tr><th scope="row">Medium van</th><td>&pound;40</td><td>&pound;40</td><td>&pound;65</td><td>&pound;95</td></tr>
+                  <tr><th scope="row">Large van</th><td>&pound;45</td><td>&pound;45</td><td>&pound;65</td><td>&pound;100</td></tr>
+                  <tr><th scope="row">Extra-large van</th><td>&pound;55</td><td>&pound;50</td><td>&pound;65</td><td>&pound;105</td></tr>
+                  <tr><th scope="row">Minibus / campervan</th><td>&pound;55</td><td>&pound;60+</td><td>&pound;75+</td><td>&pound;115+</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>Detailing &amp; specialist treatments <span class="summary-meta">A little more attention</span></summary>
+          <div class="details-content specialist-grid">
+            <div><h3>Detailing &amp; paint correction</h3><p class="detail-price">&pound;35 / hour</p><p>Interior problem areas, light scratches, swirl marks and dull paintwork. Interior detailing is added to an Interior or Full Valet; exterior correction is added to an HD Polish service. Exterior work has a 3-hour minimum; 3&ndash;4 hours is usually needed. Machine polishing is included when needed.</p></div>
+            <div><h3>Paint touch-up</h3><p class="detail-price">&pound;35 / hour</p><p>For deeper scratches, stone chips and rust spots. Supply the correct paint pen for your vehicle. Time depends on the damage; one panel takes around an hour. A touch-up reduces visibility rather than giving a respray finish.</p></div>
+            <div><h3>Carnauba wax</h3><p class="detail-price">From &pound;60</p><p>Specialist natural-palm wax, including a pre-wash and tyre dressing. Prices based on a standard car. A Wash &amp; HD Polish is recommended first on used vehicles.</p></div>
+            <div><h3>Convertible roof treatment</h3><p class="detail-price">Average &pound;100</p><p>Canvas roof cleaning and waterproofing, added to any HD Polish job. The published treatment guarantee is up to one year. Extra cleaning time is discussed first.</p></div>
+            <div><h3>Convertible roof colour restoration</h3><p class="detail-price">Additional &pound;100</p><p>Canvas or mohair dye to restore faded roof colour. Adds approximately two hours to the roof service.</p></div>
+            <div><h3>Other vehicles</h3><p class="detail-price">&pound;30 / hour</p><p>Limousines, caravans, lorries, tractors, boats and motorbikes. Call to discuss your vehicle and the work required.</p></div>
+          </div>
+        </details>
+        <details>
+          <summary>Silver Seal protection <span class="summary-meta">Paintwork &amp; interior</span></summary>
+          <div class="details-content">
+            <p>Current published promotional prices are shown below, with the original advertised prices in brackets. Confirm availability when requesting your quote.</p>
+            <div class="table-scroll" role="region" aria-label="Silver Seal car protection prices" tabindex="0">
+              <table>
+                <caption>Current price (original advertised price)</caption>
+                <thead><tr><th scope="col">Protection</th><th scope="col">Car</th><th scope="col">4&times;4</th><th scope="col">7-seater</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Total car: paint &amp; interior</th><td>&pound;200 (&pound;400)</td><td>&pound;250 (&pound;500)</td><td>&pound;275 (&pound;550)</td></tr>
+                  <tr><th scope="row">Paint protection</th><td>&pound;150 (&pound;300)</td><td>&pound;200 (&pound;400)</td><td>&pound;200 (&pound;400)</td></tr>
+                  <tr><th scope="row">Interior protection</th><td>&pound;75 (&pound;150)</td><td>&pound;100 (&pound;200)</td><td>&pound;125 (&pound;250)</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Used vehicles need a Full Valet with HD Polish before total protection, a Wash &amp; HD Polish before paint protection, or an Interior Valet before interior protection. Paint correction may also be recommended. Preparation is additional.</p>
+            <p class="small-note">Autosmart guarantee certificate: 3 years for new vehicles or vehicles under 5 years old with up to 25,000 miles; 2 years for vehicles under 5 years old with 25,000&ndash;50,000 miles; 1 year for vehicles under 5 years old with over 50,000 miles. Confirm eligibility and terms before purchase.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Optional extras for cars <span class="summary-meta">Make it your own</span></summary>
+          <div class="details-content">
+            <p>Based on a standard car unless a different vehicle size is shown.</p>
+            <dl class="extras-list">
+              <div><dt>HD Polish upgrade (Mini or Full Valet)</dt><dd>Car &pound;10 / 4&times;4 &amp; 7-seater &pound;15</dd></div>
+              <div><dt>De-tar</dt><dd>Car &pound;10 / 4&times;4 &amp; 7-seater &pound;12.50</dd></div>
+              <div><dt>Tar &amp; glue removal</dt><dd>From &pound;10</dd></div>
+              <div><dt>Screenwash refill, jets cleaned &amp; wiper blades degreased</dt><dd>&pound;2.50</dd></div>
+              <div><dt>Door &amp; boot shuts polished and re-greased</dt><dd>&pound;6</dd></div>
+              <div><dt>Extra dog hair removal</dt><dd>&pound;7.50 / 15 minutes</dd></div>
+              <div><dt>Shampoo: front seat</dt><dd>&pound;10 each</dd></div>
+              <div><dt>Shampoo: back seat</dt><dd>&pound;15</dd></div>
+              <div><dt>Shampoo: carpets</dt><dd>&pound;15</dd></div>
+              <div><dt>Shampoo: mats</dt><dd>&pound;8</dd></div>
+              <div><dt>Shampoo: headlining &amp; visors</dt><dd>&pound;10</dd></div>
+              <div><dt>Shampoo: boot</dt><dd>&pound;10</dd></div>
+              <div><dt>Extreme alloy wheel &amp; exhaust clean and protection polish (not for reconditioned wheels)</dt><dd>&pound;15</dd></div>
+              <div><dt>Leather conditioning &amp; protection</dt><dd>2 seats &pound;20 / 5 seats &pound;30 / 7 seats &pound;45</dd></div>
+              <div><dt>Leather reconditioning (listed Mini, Interior &amp; Full Valet upgrade)</dt><dd>&pound;30</dd></div>
+            </dl>
+          </div>
+        </details>
+        <details>
+          <summary>Van, minibus &amp; campervan extras <span class="summary-meta">Workhorses welcome</span></summary>
+          <div class="details-content">
+            <dl class="extras-list">
+              <div><dt>Longer-lasting HD / winter polish upgrade</dt><dd>Small &pound;10 / Medium &pound;15 / Large, minibus &amp; campervan &pound;20 / XL &pound;25</dd></div>
+              <div><dt>Leather seat reconditioning</dt><dd>2 seats &pound;20</dd></div>
+              <div><dt>Silver Seal interior protector</dt><dd>&pound;50 (small van basis)</dd></div>
+              <div><dt>Signwriting &amp; ghost removal</dt><dd>&pound;35 / hour (average 4 hours)</dd></div>
+              <div><dt>Detailing &amp; paint correction / scratch removal</dt><dd>&pound;35 / hour (minimum 3 hours)</dd></div>
+              <div><dt>Silver Seal paint protector</dt><dd>Small &pound;150 / Medium &pound;175 / Large, minibus &amp; campervan &pound;200 / XL &pound;220</dd></div>
+            </dl>
+            <p class="small-note">Paint protection may require detailing and paint correction first. Sign removal time depends on the amount and age of the signs.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="reveal"><p class="eyebrow">02 / The difference is in the care</p><h2 id="about-title">Your pride and joy.<br><span>In experienced hands.</span></h2><p class="section-intro">Independent mobile valeting, established in March 2008. Personal attention, the right equipment and no need to leave your driveway.</p><a class="text-link" href="#contact">Let's talk about your car <span aria-hidden="true">&nearr;</span></a></div>
+        <div class="benefits">
+          <article class="benefit reveal"><span class="benefit-number">01</span><div><h3>Experience, not shortcuts.</h3><p>Over 20 years of industry experience, caring for everything from classic cars to everyday family vehicles.</p></div></article>
+          <article class="benefit reveal"><span class="benefit-number">02</span><div><h3>Professional care. Peace of mind.</h3><p>Comprehensive motor trade insurance and &pound;1 million public liability cover, as listed on the current business website.</p></div></article>
+          <article class="benefit reveal"><span class="benefit-number">03</span><div><h3>Well equipped. At your address.</h3><p>Water and professional cleaning products come with the van. Just provide access to your vehicle and an electric socket.</p></div></article>
+          <article class="benefit reveal"><span class="benefit-number">04</span><div><h3>A clear quote, before we start.</h3><p>Tell us about your vehicle and its condition. Any extra work or costs are discussed with you first.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading reveal"><div><p class="eyebrow">03 / The finishing touches</p><h2 id="gallery-title">The work.<br><span>Up close.</span></h2></div><p>A place for the real transformations. These clearly marked photo slots are ready for pictures of the team's own work.</p></div>
+      <div class="gallery-grid">
+        <figure class="gallery-slot gallery-wide reveal"><div class="gallery-art" aria-hidden="true"><svg><use href="./assets/icons.svg#camera"></use></svg><span>YOUR WORK, IN FOCUS</span></div><figcaption><span><strong>Paintwork, perfected.</strong><small>Photo placeholder &middot; exterior finish</small></span><span aria-hidden="true">01</span></figcaption></figure>
+        <figure class="gallery-slot reveal"><div class="gallery-art" aria-hidden="true"><svg><use href="./assets/icons.svg#camera"></use></svg><span>THE INSIDE STORY</span></div><figcaption><span><strong>A fresh perspective.</strong><small>Photo placeholder &middot; interior valet</small></span><span aria-hidden="true">02</span></figcaption></figure>
+        <figure class="gallery-slot reveal"><div class="gallery-art" aria-hidden="true"><svg><use href="./assets/icons.svg#camera"></use></svg><span>SMALL DETAILS. BIG DIFFERENCE.</span></div><figcaption><span><strong>Details that shine.</strong><small>Photo placeholder &middot; wheels &amp; trims</small></span><span aria-hidden="true">03</span></figcaption></figure>
+        <figure class="gallery-slot gallery-wide reveal"><div class="gallery-art" aria-hidden="true"><svg><use href="./assets/icons.svg#camera"></use></svg><span>A TRANSFORMATION WORTH SHARING</span></div><figcaption><span><strong>Before meets after.</strong><small>Photo placeholder &middot; before &amp; after</small></span><span aria-hidden="true">04</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">04 / Customer feedback</p><h2 id="reviews-title">A good finish.<br><span>A lasting impression.</span></h2></div><p>Space for genuine Google feedback. Every card below is a demonstration placeholder, not a real review or a verified rating.</p></div>
+        <div class="review-grid" id="review-grid"></div>
+        <noscript><p class="notice">Six clearly labelled review placeholders will appear when JavaScript is enabled. No customer reviews have been added yet.</p></noscript>
+        <div class="review-cta">
+          <div><h3>Happy with the finish?</h3><p>Honest feedback helps a local business grow.</p></div>
+          <a class="button button-primary" id="review-link" href="https://search.google.com/local/writereview?placeid=ChIJm8ZoXNU4dkgRu1elKjS1-Mw" target="_blank" rel="noopener noreferrer">Leave us a 5 star review on Google <span aria-hidden="true">&nearr;</span></a>
+        </div>
+        <p class="small-note">Google may ask you to sign in to leave your review.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="area" aria-labelledby="area-title">
+      <div class="section-heading reveal"><div><p class="eyebrow">05 / Local care, a little further</p><h2 id="area-title">St Albans.<br><span>And down your road.</span></h2></div><p>Mobile valeting across the local area and beyond. Further journeys have a minimum spend to cover travel time and costs.</p></div>
+      <div class="area-grid">
+        <div class="area-card area-local reveal"><div class="area-icon" aria-hidden="true"><svg><use href="./assets/icons.svg#pin"></use></svg></div><p class="eyebrow">On our doorstep</p><h3>No minimum spend.</h3><p>St Albans, Harpenden, Wheathampstead, Sandridge, Hatfield, London Colney, Redbourn and Park Street.</p><a class="text-link" href="tel:+447985611793">Check your postcode <span aria-hidden="true">&nearr;</span></a></div>
+        <div class="area-bands">
+          <details open><summary>&pound;75 minimum <span class="summary-meta">Nearby areas</span></summary><div class="details-content"><p>Radlett, Bricket Wood, Flamstead, Kinsbourne Green, Gustard Wood and Kimpton.</p></div></details>
+          <details><summary>&pound;100 minimum <span class="summary-meta">A little further</span></summary><div class="details-content"><p>Welwyn Garden City, Potters Bar, Brookmans Park, Elstree, Borehamwood, Hemel Hempstead, Markyate, Slip End, Caddington, Codicote, Kimpton and North Watford.</p></div></details>
+          <details><summary>&pound;150 minimum <span class="summary-meta">Wider coverage</span></summary><div class="details-content"><p>Watford, Barnet, Hertford, Stevenage, Hitchin, Luton, Dunstable, Leighton Buzzard, Berkhamsted, Tring, Chesham, Kings Langley and Cuffley.</p></div></details>
+          <p class="small-note">Kimpton appears in both the &pound;75 and &pound;100 bands on the current site; please call to confirm. Area not listed? Get in touch and we'll see what we can do.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">06 / Let's get it looking its best</p>
+          <h2 id="contact-title">Your next<br><span>fresh start.</span></h2>
+          <p class="section-intro">Tell us a little about your car and what it needs. We'll come back to you with a quote. No online booking, no commitment.</p>
+          <a class="contact-phone" href="tel:+447985611793">07985 611793 <span aria-hidden="true">&nearr;</span></a>
+          <a class="contact-email" href="mailto:Lsmobilevaleting@hotmail.co.uk">Lsmobilevaleting@hotmail.co.uk</a>
+          <div class="contact-note"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#pin"></use></svg><p>Based in St Albans, Hertfordshire.<br>Working at your home or workplace.</p></div>
+          <details class="weather-note"><summary>A note about the weather</summary><div class="details-content"><p>Valeting can continue in rain, but hand polishing, detailing and paint protection may need to be rearranged.</p></div></details>
+        </div>
+        <div class="quote-panel">
+          <h3>Get a no-obligation quote</h3>
+          <p class="form-intro">Fields marked <span aria-hidden="true">*</span> are required.</p>
+          <p class="notice" id="hosting-notice">Quote submissions are available on the Netlify deployment. On this concept demo, please call or email instead.</p>
+          <form name="quote" method="POST" action="./thanks.html" data-netlify="true" netlify-honeypot="bot-field" id="quote-form">
+            <input type="hidden" name="form-name" value="quote">
+            <p class="honeypot" aria-hidden="true"><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+            <div class="form-grid">
+              <div class="field"><label for="name">Name *</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
+              <div class="field"><label for="phone">Phone *</label><input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40" required></div>
+              <div class="field field-full"><label for="email">Email *</label><input type="email" id="email" name="email" autocomplete="email" maxlength="254" required></div>
+              <div class="field"><label for="car">Car / vehicle *</label><input id="car" name="car" placeholder="Make and model" maxlength="150" required></div>
+              <div class="field"><label for="service">Service *</label>
+                <select id="service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option>Wash &amp; HD Polish</option><option>Mini Valet</option><option>Interior Valet</option><option>Full Valet</option>
+                  <option>Interior Detailing</option><option>Detailing &amp; Paint Correction</option><option>Paint Touch-up</option>
+                  <option>Carnauba Wax</option><option>Silver Seal Total Protection</option><option>Silver Seal Paint Protection</option><option>Silver Seal Interior Protection</option>
+                  <option>Convertible Roof Treatment</option><option>Convertible Roof Colour Restoration</option><option>Signwriting &amp; Ghost Removal</option><option>Optional Extras</option><option>Other / Not sure</option>
+                </select>
+              </div>
+              <div class="field field-full"><label for="message">Message <span class="optional">(optional)</span></label><textarea id="message" name="message" rows="4" maxlength="3000" placeholder="Your area or postcode, vehicle condition and anything else we should know."></textarea></div>
+            </div>
+            <p class="privacy-note">Your details will only be used to respond to your enquiry. Please don't include sensitive information.</p>
+            <button class="button button-primary form-submit" type="submit" disabled>Send my quote request <span aria-hidden="true">&nearr;</span></button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            <noscript><p class="notice">Enable JavaScript to send a quote request on Netlify, or use the phone and email links.</p></noscript>
+          </form>
+          <div id="form-success" class="form-success" tabindex="-1" hidden><span class="success-check" aria-hidden="true">&#10003;</span><h3>Thanks. Your request is on its way.</h3><p>We've received your quote request and will be in touch using the details you provided. This is an enquiry, not a booking.</p><a class="text-link" href="tel:+447985611793">Need to speak sooner? Call us &nearr;</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-main"><a href="#home" class="footer-brand">LS Mobile Valeting<span>Professional care. At your doorstep.</span></a><nav aria-label="Footer navigation"><a href="#services">Services</a><a href="#area">Service area</a><a href="#contact">Contact</a><a href="#home">Back to top &uarr;</a></nav></div>
+    <div class="container footer-bottom"><p>&copy; <span id="year">2026</span> LS Mobile Valeting.</p><p>Concept demo by Joseph &middot; EYR.</p></div>
+  </footer>
+  <a class="mobile-call" href="tel:+447985611793"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg><span>Tap to call <strong>07985 611793</strong></span><span aria-hidden="true">&nearr;</span></a>
+</body>
+</html>
