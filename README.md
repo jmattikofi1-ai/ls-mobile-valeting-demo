@@ -119,6 +119,7 @@ Downloaded from Pexels and used under the [Pexels license](https://www.pexels.co
 ## Accessibility and performance
 
 - Responsive, bounded layouts; fluid typography; locally hosted fonts; no embeds, analytics or third-party runtime requests.
+- The logo and grain are pre-rendered WebP assets; the browser does not need to generate procedural SVG noise. Scroll reveals are batched, with transforms created only as content enters view.
 - Semantic headings, form labels, visible keyboard focus, skip link, accessible price tables, native disclosure controls and a mobile tap-to-call link.
 - GSAP / ScrollTrigger / Lenis are locally hosted. Lenis smooths wheel input on fine-pointer devices, while phones keep native touch scrolling. No scroll hijacking or page pinning.
 - The hero has a slow Ken Burns zoom; service names scroll in a marquee; prices and CTAs have restrained amber glows; fine-pointer devices get magnetic button hover.
